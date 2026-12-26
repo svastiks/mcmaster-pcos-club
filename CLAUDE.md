@@ -39,7 +39,7 @@ Articles usually arrive as a .docx or PDF.
 
 1. Extract the images from the document (don't screenshot them), apply any crop the document uses, and save them in `client/public/articles/` with descriptive snake_case names.
 2. Create `client/app/research/articles/<snake_case_slug>/page.tsx`. Copy the layout from a recent one such as `pcos_to_pmos_name_change`: back button, title, `By: <author>`, one `<section>` per heading, `<figure>` with alt text and `<figcaption>`, then references.
-3. Add a `<Link>` card at the end of the Member Articles list in `client/app/research/page.tsx`: `Title — by Author`, plus an `aria-label`.
+3. Add a `<Link>` card at the top of the Member Articles list (newest first) in `client/app/research/page.tsx`: `Title — by Author`, plus an `aria-label`.
 4. Run the build and check the page and its images in the browser.
 
 Content rules:
