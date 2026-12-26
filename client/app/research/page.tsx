@@ -94,6 +94,28 @@ export default function ResearchPage() {
                 The Future of PMOS: What Hope is There? — by Sofia R.M. Jacome
               </h3>
             </Link>
+
+            <Link
+              href="/research/articles/pcos_to_pmos_name_change"
+              aria-label="Read PCOS is now called PMOS: Why did the name change? by Sofia R.M. Jacome"
+              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
+            >
+              <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                PCOS is now called PMOS: Why did the name change? — by Sofia
+                R.M. Jacome
+              </h3>
+            </Link>
+
+            <Link
+              href="/research/articles/pmos_and_mental_health"
+              aria-label="Read PMOS and Mental Health: Understanding the Link Between Hormones, Depression, and Anxiety"
+              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
+            >
+              <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                PMOS and Mental Health: Understanding the Link Between Hormones,
+                Depression, and Anxiety
+              </h3>
+            </Link>
           </div>
         </section>
 
