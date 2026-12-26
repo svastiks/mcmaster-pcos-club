@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { Badge } from "@/components/ui/badge"
 import {
   Card,
   CardContent,
@@ -12,6 +13,65 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion"
+
+type Article = {
+  slug: string
+  title: string
+  author?: string
+  date: string
+}
+
+// Newest first. date is the month the article was added to the site.
+// Articles sharing the newest date get the "Latest" tag.
+const articles: Article[] = [
+  {
+    slug: "pmos_and_mental_health",
+    title: "PMOS and Mental Health: Understanding the Link Between Hormones, Depression, and Anxiety",
+    date: "Dec 2026",
+  },
+  {
+    slug: "pcos_to_pmos_name_change",
+    title: "PCOS is now called PMOS: Why did the name change?",
+    author: "Sofia R.M. Jacome",
+    date: "Dec 2026",
+  },
+  {
+    slug: "future_of_pmos",
+    title: "The Future of PMOS: What Hope is There?",
+    author: "Sofia R.M. Jacome",
+    date: "Jul 2026",
+  },
+  {
+    slug: "women_making_change_in_pmos_research",
+    title: "Women Making a Change in PMOS Research",
+    author: "Noelle F. Di Perna",
+    date: "Jul 2026",
+  },
+  {
+    slug: "cyclic_progesterone_spironolactone",
+    title: "Breaking Down Current Research: Cyclic Progesterone and Spironolactone Treatment for Polyendocrine Metabolic Ovarian Syndrome — A Feasibility Study by Kaitlin Nelson (MSc)",
+    author: "Sofia R.M. Jacome",
+    date: "Jan 2026",
+  },
+  {
+    slug: "pharmacological_management",
+    title: "Pharmacological Management of Symptoms Associated with Polyendocrine Metabolic Ovarian Syndrome",
+    author: "Noelle F. Di Perna",
+    date: "Jan 2026",
+  },
+  {
+    slug: "role_of_hormones",
+    title: "The Role of Hormones in Polyendocrine Metabolic Ovarian Syndrome (PMOS)",
+    author: "Sofia R.M. Jacome",
+    date: "Nov 2025",
+  },
+  {
+    slug: "long_term_health_effects",
+    title: "Long-Term Health Effects Associated with Polyendocrine Metabolic Ovarian Syndrome (PMOS)",
+    author: "Noelle F. Di Perna",
+    date: "Nov 2025",
+  },
+]
 
 export default function ResearchPage() {
   return (
@@ -29,93 +89,22 @@ export default function ResearchPage() {
             Member Articles
           </h2>
           <div className="space-y-4">
-            <Link
-              href="/research/articles/pmos_and_mental_health"
-              aria-label="Read PMOS and Mental Health: Understanding the Link Between Hormones, Depression, and Anxiety"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                PMOS and Mental Health: Understanding the Link Between Hormones,
-                Depression, and Anxiety
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/pcos_to_pmos_name_change"
-              aria-label="Read PCOS is now called PMOS: Why did the name change? by Sofia R.M. Jacome"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                PCOS is now called PMOS: Why did the name change? — by Sofia
-                R.M. Jacome
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/future_of_pmos"
-              aria-label="Read The Future of PMOS: What Hope is There by Sofia R.M. Jacome"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                The Future of PMOS: What Hope is There? — by Sofia R.M. Jacome
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/women_making_change_in_pmos_research"
-              aria-label="Read Women Making a Change in PMOS Research by Noelle F. Di Perna"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                Women Making a Change in PMOS Research — by Noelle F. Di Perna
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/cyclic_progesterone_spironolactone"
-              aria-label="Read Breaking Down Current Research: Cyclic Progesterone and Spironolactone Treatment for PMOS by Sofia R.M. Jacome"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                Breaking Down Current Research: Cyclic Progesterone and
-                Spironolactone Treatment for Polyendocrine Metabolic Ovarian
-                Syndrome — A Feasibility Study by Kaitlin Nelson (MSc) — by
-                Sofia R.M. Jacome
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/pharmacological_management"
-              aria-label="Read Pharmacological Management of Symptoms Associated with PMOS by Noelle F. Di Perna"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                Pharmacological Management of Symptoms Associated with
-                Polyendocrine Metabolic Ovarian Syndrome — by Noelle F. Di Perna
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/role_of_hormones"
-              aria-label="Read The Role of Hormones in PMOS by Sofia R.M. Jacome"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                The Role of Hormones in Polyendocrine Metabolic Ovarian Syndrome
-                (PMOS) — by Sofia R.M. Jacome
-              </h3>
-            </Link>
-
-            <Link
-              href="/research/articles/long_term_health_effects"
-              aria-label="Read Long-Term Health Effects Associated with PMOS by Noelle F. Di Perna"
-              className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
-            >
-              <h3 className="text-lg font-semibold text-gray-900 mb-1">
-                Long-Term Health Effects Associated with Polyendocrine Metabolic
-                Ovarian Syndrome (PMOS) — by Noelle F. Di Perna
-              </h3>
-            </Link>
+            {articles.map((article) => (
+              <Link
+                key={article.slug}
+                href={`/research/articles/${article.slug}`}
+                className="block p-4 border border-gray-200 rounded-lg hover:bg-gray-50 hover:border-gray-300 transition-colors"
+              >
+                <h3 className="text-lg font-semibold text-gray-900 mb-1">
+                  {article.title}
+                  {article.author && ` — by ${article.author}`}
+                  {article.date === articles[0].date && (
+                    <Badge className="ml-2 align-middle">Latest</Badge>
+                  )}
+                </h3>
+                <p className="text-sm text-gray-500">{article.date}</p>
+              </Link>
+            ))}
           </div>
         </section>
 
