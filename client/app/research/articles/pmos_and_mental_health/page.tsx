@@ -14,9 +14,12 @@ export default function PmosAndMentalHealthPage() {
         </Button>
 
         <article className="bg-white rounded-lg shadow-lg p-8 md:p-12">
-          <h1 className="text-4xl font-bold text-gray-900 mb-12 text-center">
+          <h1 className="text-4xl font-bold text-gray-900 mb-2 text-center">
             PMOS and Mental Health: Understanding the Link Between Hormones, Depression, and Anxiety
           </h1>
+          <p className="text-center text-gray-600 mb-12 text-lg">
+            By: Saina Guity Payma
+          </p>
 
           <div className="prose prose-lg max-w-none">
             <section className="mb-8">

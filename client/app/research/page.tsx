@@ -27,6 +27,7 @@ const articles: Article[] = [
   {
     slug: "pmos_and_mental_health",
     title: "PMOS and Mental Health: Understanding the Link Between Hormones, Depression, and Anxiety",
+    author: "Saina Guity Payma",
     date: "Dec 2026",
   },
   {
